@@ -1,9 +1,8 @@
-Welcome to the FKSrepack wiki!
+### Welcome to the FKSrepack wiki!
 
-FOR Loop
-
-```
-FOREACH($test as $k => $v) {
+Test for loop in PHP
+```php
+foreach($test as $k => $v) {
   echo 'Something Here!';
 }
 ```
